@@ -50,7 +50,7 @@ const CSS = `
   --beacon:60px;
   --beacon-top:414px;
   --compose-top:488px;
-  --crowd-top:540px;
+  --crowd-top:478px;
   --crowd-h:360px;
   --peep-base:146px;   /* figure width at the nearest depth */
   --peep-grow:2.62;    /* px of width gained per unit of depth */
@@ -130,13 +130,13 @@ const CSS = `
 
 /* ---- laptop ---- */
 @media (max-width:1180px){
-  .rch{--beacon-top:392px;--compose-top:462px;--crowd-top:512px;--crowd-h:330px;--peep-base:128px;--peep-grow:2.3;--min-h:840px}
+  .rch{--beacon-top:392px;--compose-top:462px;--crowd-top:456px;--crowd-h:330px;--peep-base:128px;--peep-grow:2.3;--min-h:840px}
   .rch .links{gap:24px;font-size:14px}
 }
 
 /* ---- tablet: the nav links are the first thing with no room ---- */
 @media (max-width:900px){
-  .rch{--nav-h:66px;--hero-top:84px;--beacon:54px;--beacon-top:400px;--compose-top:466px;--crowd-top:510px;--crowd-h:300px;--peep-base:108px;--peep-grow:1.9;--peep-count:30;--reach-max:2;--tip-w:min(60vw,340px);--min-h:800px}
+  .rch{--nav-h:66px;--hero-top:84px;--beacon:54px;--beacon-top:400px;--compose-top:466px;--crowd-top:454px;--crowd-h:300px;--peep-base:108px;--peep-grow:1.9;--peep-count:30;--reach-max:2;--tip-w:min(60vw,340px);--min-h:800px}
   .rch .links{display:none}
   .rch .tbox{white-space:normal;line-height:1.35;padding:7px 12px;align-items:flex-start}
   .rch .tbox .tg{margin-top:1px}
@@ -144,7 +144,7 @@ const CSS = `
 
 /* ---- phone: one cycle at a time, smaller figures, wrapping bubbles ---- */
 @media (max-width:640px){
-  .rch{--nav-h:58px;--hero-top:64px;--beacon:44px;--beacon-top:436px;--compose-top:492px;--crowd-top:528px;--crowd-h:230px;--peep-base:72px;--peep-grow:1.15;--peep-count:16;--reach-max:1;--tip-w:min(74vw,250px);--min-h:660px}
+  .rch{--nav-h:58px;--hero-top:64px;--beacon:44px;--beacon-top:436px;--compose-top:492px;--crowd-top:484px;--crowd-h:230px;--peep-base:72px;--peep-grow:1.15;--peep-count:16;--reach-max:1;--tip-w:min(74vw,250px);--min-h:660px}
   .rch .nav .in{padding:0 16px}
   .rch .brand{font-size:18px}
   .rch .brand img{width:21px;height:24px}
@@ -164,7 +164,7 @@ const CSS = `
 
 /* ---- landscape phone: almost no vertical room, so drop the crowd band ---- */
 @media (max-height:560px) and (orientation:landscape){
-  .rch{--hero-top:56px;--nav-h:52px;--beacon-top:300px;--compose-top:352px;--crowd-top:386px;--crowd-h:170px;--peep-base:66px;--peep-grow:1;--peep-count:14;--min-h:520px}
+  .rch{--hero-top:56px;--nav-h:52px;--beacon-top:300px;--compose-top:352px;--crowd-top:350px;--crowd-h:170px;--peep-base:66px;--peep-grow:1;--peep-count:14;--min-h:520px}
   .rch h1{font-size:clamp(26px,4.4vw,44px);margin:10px 0 0}
   .rch .lead{margin-top:12px;font-size:13.5px}
   .rch .ctas{margin-top:14px;flex-direction:row}
